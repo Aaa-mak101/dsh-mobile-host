@@ -1,0 +1,40 @@
+{
+  "name": "dsh-mobile-host",
+  "version": "1.0.0",
+  "description": "灵机 Lingji · DSH 手机端宿主插件：给手机 App 提供精简的 HTTP API（会话列表、消息、审批、配对）",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib/",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "lingji",
+    "mobile",
+    "http-api"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aaa-mak101/dsh-mobile-host.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": ">=0.2.0-0",
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-typert-protocol": "*",
+    "@deepseek-ai/schemastery": "*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

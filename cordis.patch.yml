@@ -1,0 +1,5 @@
+# 这是本插件的装配层。
+# profile 里引入本 bundle 之后，DSH 会把下面这一行装进插件树。
+- insert:
+    - id: dsh-mobile-host
+      name: 'dsh-mobile-host'
